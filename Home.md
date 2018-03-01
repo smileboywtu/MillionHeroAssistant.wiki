@@ -27,4 +27,4 @@
 - lxml
 - ABD
 - Selenium
-- [Github 基本教程](./github-tutorial.md)
+- [Github 基本教程](github-tutorial)
