@@ -23,8 +23,8 @@
 - 信息关联度分析
 - Requests
 - BeatifulSoup4
-- XPath
-- LXML
+- xpath
+- lxml
 - ABD
 - Selenium
 - [Github 基本教程](./github-tutorial.md)
