@@ -62,6 +62,7 @@ git push origin master
 1. 进入到项目的中心仓库，点击fork到自己的Github
 2. 从自己的Github页面clone代码到本地，修改版本并提交
 3. 将自己的代码先提交到自己的Github仓库
+
 ``` shell
 ## 显示所有的remote 配置
 git remote -v

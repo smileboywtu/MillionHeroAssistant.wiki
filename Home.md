@@ -27,4 +27,10 @@
 - lxml
 - ABD
 - Selenium
-- [Github 基本教程](Github-Tutorial)
+- [Github 基本教程](https://bob.36deep.com/github-tutorial)
+
+## 大纲
+
+- [x] github 基本使用说明
+- python 基础教程
+
