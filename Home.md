@@ -22,6 +22,9 @@
 - 百度OCR识别
 - 信息关联度分析
 - Requests
+- BeatifulSoup4
+- XPath
+- LXML
 - ABD
 - Selenium
 - [Github 基本教程](./github-tutorial.md)
