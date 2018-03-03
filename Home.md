@@ -17,13 +17,13 @@
 下面是需要的前置知识，也给了部分我觉得不错的链接，大家也可以根据自己的偏好，选择自己的。
 
 - Python
-- 网页爬取基础
+- 多进程
 - 结巴分词
 - 百度OCR识别
 - 信息关联度分析
 - Requests
-- BeatifulSoup4
-- xpath
+- Requests-html(http://html.python-requests.org/en/latest/)
+- xpath(https://zhuanlan.zhihu.com/p/29436838)
 - lxml
 - ABD
 - Selenium
