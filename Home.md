@@ -22,8 +22,8 @@
 - 百度OCR识别
 - 信息关联度分析
 - Requests
-- Requests-html(http://html.python-requests.org/en/latest/)
-- xpath(https://zhuanlan.zhihu.com/p/29436838)
+- [Requests-html](http://html.python-requests.org/en/latest/)
+- [xpath](https://zhuanlan.zhihu.com/p/29436838)
 - lxml
 - ABD
 - Selenium
